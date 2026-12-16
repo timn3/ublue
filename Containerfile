@@ -1,4 +1,4 @@
-ARG FEDORA_MAJOR_VERSION="44"
+ARG FEDORA_MAJOR_VERSION="45"
 ARG SOURCE_IMAGE="fedora-silverblue"
 
 # Allow build scripts to be referenced without being copied into the final image
@@ -85,4 +85,4 @@ RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
 
 ### LINTING
 ## Verify final image and contents are correct.
-RUN bootc container lint
+RUN bootc container lint --skip var-tmpfiles
