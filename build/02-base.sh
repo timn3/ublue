@@ -12,6 +12,7 @@ dnf5 install -y \
     chezmoi \
     distrobox \
     dua-cli \
+    eza \
     fastfetch \
     fd-find \
     ffmpeg \
@@ -46,9 +47,6 @@ dnf5 install -y \
     wofi \
     zoxide \
     zsh
-
-# Install eza
-sh /ctx/build/scripts/install-eza.sh
 
 # Install battop
 sh /ctx/build/scripts/install-battop.sh
