@@ -39,7 +39,6 @@ dnf5 install -y \
     pavucontrol \
     powerstat \
     powertop \
-    procs \
     rg \
     tree-sitter-cli \
     udiskie \
