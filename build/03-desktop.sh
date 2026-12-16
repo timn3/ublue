@@ -9,7 +9,6 @@ dnf5 install -y \
     glycin-thumbnailer \
     helix \
     kde-connect \
-    pinta \
     podman \
     podman-compose \
     restic \
