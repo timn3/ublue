@@ -4,6 +4,12 @@ set -ouex pipefail
 # Install bitwarden
 sh /ctx/build/scripts/install-bitwarden.sh
 
+
+
+dnf5 -y copr enable vorona/aws-rpm-packages 
+dnf5 -y install awsvpnclient
+dnf5 -y copr disable vorona/aws-rpm-packages 
+
 ### Install flatpaks
 ## Switch to flatpak-preinstall when available
 if [[ "$(rpm -E %fedora)" -ge "44" || "$(flatpak --version | awk '{ print $2 }' | awk -F . '{ print $2 }')" -ge "17" ]]; then
