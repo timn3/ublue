@@ -72,8 +72,8 @@ dnf5 install -y \
 
 dnf5 -y copr enable wojnilowicz/ungoogled-chromium 
 dnf5 -y install ungoogled-chromium
-dnf5 -y copr disable wojnilowicz/ungoogled-chromium 
-rm /etc/yum.repos.d/google-chrome.repo
+# dnf5 -y copr disable wojnilowicz/ungoogled-chromium 
+# rm /etc/yum.repos.d/google-chrome.repo
 
 
 # Install vs code
