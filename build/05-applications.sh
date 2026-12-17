@@ -4,11 +4,9 @@ set -ouex pipefail
 # Install bitwarden
 sh /ctx/build/scripts/install-bitwarden.sh
 
-
-
 dnf5 -y copr enable vorona/aws-rpm-packages 
-dnf5 -y install awsvpnclient
-dnf5 -y copr disable vorona/aws-rpm-packages 
+dnf5 -y install awsvpnclient awscli
+# dnf5 -y copr disable vorona/aws-rpm-packages 
 
 ### Install flatpaks
 ## Switch to flatpak-preinstall when available
