@@ -33,6 +33,7 @@ dnf5 install -y \
     libcamera-gstreamer \
     lm_sensors \
     make \
+    mosh \
     nautilus-python \
     neovim \
     nmtui \
